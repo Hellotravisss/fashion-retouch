@@ -1,0 +1,13 @@
+{
+ "input": "input.tif",
+ "subject_mask": "subject_mask.png",
+ "out_retouched": "retouched.tif",
+ "out_graded": "graded.tif",
+ "seed": 7,
+ "subject_ignore_left_px": 360,
+ "clean_plate_left": {"x0": 388, "ramp": 20},
+ "wall_specks": {"manual": [[1020, 4067, 55, 14], [1077, 4067, 18, 14], [1760, 4082, 16, 12]]},
+ "skin": {"face_box": [1550, 950, 2200, 1450], "chest_box": [1650, 1450, 2300, 1950]},
+ "floor": {"x_start": 400, "search_y": [4300, 4520]},
+ "grade": {"suit": {}, "lips": {"box": [1660, 1080, 1940, 1260]}, "floor_y": 4395}
+}

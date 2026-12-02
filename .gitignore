@@ -1,0 +1,8 @@
+*_orig.py
+__pycache__/
+*.tif
+*.psd
+*.NEF
+*.jpg
+!examples/*.jpg
+checks/
